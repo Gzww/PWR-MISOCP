@@ -1,0 +1,18 @@
+PRE-PUBLICATION PEER-REVIEW VERIFICATION NOTICE
+===============================================
+
+This repository is provided exclusively for editorial and peer-review verification of the
+manuscript submitted to Proceedings of the CSEE (《中国电机工程学报》):
+
+  "计及有限快频冲量退出与连续故障恢复的新能源调峰-调频协同调度方法"
+  ("Coordinated Peak-Shaving and Frequency-Regulation Dispatch for High-Renewable Grids
+   Considering Finite Fast-Impulse Withdrawal and Consecutive-Contingency Recovery")
+
+Prior to formal acceptance and publication:
+1. Access and use are restricted to journal editors and anonymous peer reviewers for
+   evaluating mathematical derivations, benchmark parameters, and numerical results.
+2. Redistribution, commercial use, or derivative publication without written permission
+   from the authors is prohibited.
+3. Upon formal acceptance, the complete four-stage PWR-MISOCP optimization solver,
+   monotone lattice logic-cut pipeline, and 73-bus CURENT/andes closed-loop replay scripts
+   will be released in this repository under an open-source academic license.

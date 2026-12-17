@@ -1,0 +1,6 @@
+model_id,description,mean_daily_cost_usd,mean_daily_curtailment_mwh,mean_mip_gap_pct,mean_solve_time_s,screening_total_viol_pct,viol_df_pct,viol_gscr_pct,viol_ups_pct,max_abs_df_hz,midday_73bus_dae_pass
+M1,5-min economic dispatch without frequency constraints,735912.1,4057.4,0.59,57.3,100.0,58.46,100.0,15.19,3.916,0/8
+M2,5-min linearized single-nadir SFR mixing impulse and sustained power,773845.3,4491.6,2.11,88.4,28.64,7.25,10.07,14.23,3.19,7/8
+M3,5-min four-stage MISOCP without pulsed-load polytope coordination,875511.2,6851.0,2.01,79.4,16.32,0.17,3.73,13.37,0.636,8/8
+M4,1-h static lookup-cut SCUC with fixed 15% renewable deloading,1040119.7,12426.4,0.41,10.0,70.14,64.62,9.55,8.68,2.251,2/8
+PWR-MISOCP,Proposed four-stage coordinated model (N=1 baseline),875084.7,6816.7,1.91,76.2,0.0,0.0,0.0,0.0,0.459,8/8

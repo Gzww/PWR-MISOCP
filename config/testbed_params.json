@@ -1,0 +1,59 @@
+{
+  "description": "Public benchmark parameters for the modified 73-bus 3-area IEEE RTS-GMLC testbed (PWR-MISOCP).",
+  "open_data_sources": {
+    "network_topology": "https://github.com/GridMod/RTS-GMLC",
+    "renewable_load_5min_trajectories": "https://github.com/UNSW-CEEM/NEMOSIS",
+    "pulsed_datacenter_load_traces": "https://github.com/alibaba/clusterdata",
+    "nonlinear_dae_simulator": "https://github.com/CURENT/andes"
+  },
+  "timescales": {
+    "uc_horizon_hours": 24,
+    "uc_step_h": 1.0,
+    "ed_intervals": 288,
+    "ed_step_s": 300.0,
+    "deloading_levels": 10,
+    "max_deload_ratio": 0.2
+  },
+  "frequency_and_strength_limits": {
+    "f0_hz": 50.0,
+    "rocof_max_hz_s": 1.0,
+    "df_max_uf_hz": 0.5,
+    "df_max_of_hz": 0.5,
+    "gscr_min": 1.45,
+    "t_fast_s": 1.0,
+    "t_pfr_s": 6.0,
+    "t_sec_s": 60.0,
+    "t_washout_s": 3.0,
+    "fixed_exit_baseline_tau_rec_s": 12.0,
+    "consecutive_fault_gap_s": 60.0,
+    "recharge_deadtime_s": 30.0,
+    "net_interfault_recharge_window_s": 30.0,
+    "terminal_clearance_window_s": 270.0,
+    "recharge_loss_factor_k": 1.1,
+    "worst_activation_delay_u_s": 0.3
+  },
+  "hydro_and_bess": {
+    "tw0_s": 2.0,
+    "h0_pu": 1.0,
+    "q_min_frac": 0.5,
+    "q_nom_pu": 0.78,
+    "bess_buses": [
+      101,
+      215,
+      313
+    ],
+    "bess_soc_min_pu": 0.1,
+    "bess_cc_cv_cap_low_hydro_pu": 0.7,
+    "bess_cc_cv_cap_normal_pu": 0.97,
+    "low_hydro_unit_threshold": 2
+  },
+  "co_located_hub_and_hvdc": {
+    "hub_bus": 314,
+    "hub_area": 3,
+    "gfm_rating_mva": 247.5,
+    "dc_link_time_constant_ms": 15.0,
+    "offline_polytope_substep_max_ms": 1.0,
+    "hvdc_terminal_bus": 315,
+    "hvdc_bipolar_max_mw": 450.0
+  }
+}
